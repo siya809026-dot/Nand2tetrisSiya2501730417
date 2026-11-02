@@ -9,3 +9,7 @@
 - **Timestamp:** `2026-11-01T11:20:15+05:30`
 - **Details:** Project initialized. Verified Nand, Not, And, Or, Xor gates and basic multiplexers.
 
+### Milestone 2: Document elementary logic gates and truth tables (2026-11-02)
+- **Timestamp:** `2026-11-02T15:45:22+05:30`
+- **Details:** Added truth table specifications for multi-bit chips (And16, Or16, Mux16).
+
