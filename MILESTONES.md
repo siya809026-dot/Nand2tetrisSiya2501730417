@@ -13,3 +13,7 @@
 - **Timestamp:** `2026-11-02T15:45:22+05:30`
 - **Details:** Added truth table specifications for multi-bit chips (And16, Or16, Mux16).
 
+### Milestone 3: Verify 16-bit multiplexers and demultiplexers simulation output (2026-11-03)
+- **Timestamp:** `2026-11-03T17:15:10+05:30`
+- **Details:** Passed simulation tests for DMux4Way, DMux8Way, and Mux4Way16.
+
