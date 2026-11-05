@@ -17,3 +17,7 @@
 - **Timestamp:** `2026-11-03T17:15:10+05:30`
 - **Details:** Passed simulation tests for DMux4Way, DMux8Way, and Mux4Way16.
 
+### Milestone 4: Implement HalfAdder and FullAdder combinational circuits (2026-11-05)
+- **Timestamp:** `2026-11-05T14:30:45+05:30`
+- **Details:** Built 16-bit Add16 and Inc16 chips for arithmetic unit integration.
+
