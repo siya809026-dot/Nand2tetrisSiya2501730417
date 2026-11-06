@@ -21,3 +21,7 @@
 - **Timestamp:** `2026-11-05T14:30:45+05:30`
 - **Details:** Built 16-bit Add16 and Inc16 chips for arithmetic unit integration.
 
+### Milestone 5: Synthesize ALU.hdl arithmetic unit with zr and ng condition flags (2026-11-06)
+- **Timestamp:** `2026-11-06T16:10:30+05:30`
+- **Details:** ALU.hdl completed: 18 operations supported with zero (zr) and negative (ng) status flags.
+
