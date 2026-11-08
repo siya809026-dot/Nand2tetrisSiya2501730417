@@ -25,3 +25,7 @@
 - **Timestamp:** `2026-11-06T16:10:30+05:30`
 - **Details:** ALU.hdl completed: 18 operations supported with zero (zr) and negative (ng) status flags.
 
+### Milestone 6: Add ALU test scripts and verify against official comparison output (2026-11-08)
+- **Timestamp:** `2026-11-08T13:25:18+05:30`
+- **Details:** ALU.tst passed 100% against ALU.cmp on official Hardware Simulator.
+
