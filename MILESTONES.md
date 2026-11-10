@@ -29,3 +29,7 @@
 - **Timestamp:** `2026-11-08T13:25:18+05:30`
 - **Details:** ALU.tst passed 100% against ALU.cmp on official Hardware Simulator.
 
+### Milestone 7: Design sequential memory chips: DFF, Register, and PC (2026-11-10)
+- **Timestamp:** `2026-11-10T11:40:55+05:30`
+- **Details:** Configured 16-bit Register and DFF gating under clock synchronization.
+
