@@ -33,3 +33,7 @@
 - **Timestamp:** `2026-11-10T11:40:55+05:30`
 - **Details:** Configured 16-bit Register and DFF gating under clock synchronization.
 
+### Milestone 8: Implement RAM8, RAM64, RAM512, and RAM4K memory hierarchy (2026-11-11)
+- **Timestamp:** `2026-11-11T15:55:40+05:30`
+- **Details:** Hierarchical memory modules synthesized using multi-way demultiplexers.
+
