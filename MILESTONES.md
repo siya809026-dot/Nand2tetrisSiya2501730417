@@ -37,3 +37,7 @@
 - **Timestamp:** `2026-11-11T15:55:40+05:30`
 - **Details:** Hierarchical memory modules synthesized using multi-way demultiplexers.
 
+### Milestone 9: Complete Memory.hdl decoding 32K address space for RAM, Screen, and KBD (2026-11-13)
+- **Timestamp:** `2026-11-13T18:15:12+05:30`
+- **Details:** Memory.hdl wires RAM16K (0x0000..0x3FFF), Screen (0x4000..0x5FFF), and KBD (0x6000).
+
