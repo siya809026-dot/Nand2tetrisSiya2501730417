@@ -41,3 +41,7 @@
 - **Timestamp:** `2026-11-13T18:15:12+05:30`
 - **Details:** Memory.hdl wires RAM16K (0x0000..0x3FFF), Screen (0x4000..0x5FFF), and KBD (0x6000).
 
+### Milestone 10: Design Program Counter (PC.hdl) with load, increment, and reset logic (2026-11-15)
+- **Timestamp:** `2026-11-15T14:40:25+05:30`
+- **Details:** Synchronous 15-bit PC chip completed for instruction pointer tracking.
+
