@@ -45,3 +45,7 @@
 - **Timestamp:** `2026-11-15T14:40:25+05:30`
 - **Details:** Synchronous 15-bit PC chip completed for instruction pointer tracking.
 
+### Milestone 11: Draft CPU.hdl architecture integrating ALU, A/D registers, and PC (2026-11-16)
+- **Timestamp:** `2026-11-16T16:30:19+05:30`
+- **Details:** Central Processing Unit schematic drafted and signal paths mapped.
+
