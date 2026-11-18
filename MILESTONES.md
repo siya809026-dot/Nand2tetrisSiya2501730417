@@ -49,3 +49,7 @@
 - **Timestamp:** `2026-11-16T16:30:19+05:30`
 - **Details:** Central Processing Unit schematic drafted and signal paths mapped.
 
+### Milestone 12: Implement CPU instruction decoding for A-instructions and C-instructions (2026-11-18)
+- **Timestamp:** `2026-11-18T13:10:48+05:30`
+- **Details:** Configured jump evaluation logic and writeM write-enable suppression for A-instructions.
+
