@@ -53,3 +53,7 @@
 - **Timestamp:** `2026-11-18T13:10:48+05:30`
 - **Details:** Configured jump evaluation logic and writeM write-enable suppression for A-instructions.
 
+### Milestone 13: Wire Computer.hdl top-level synchronous architecture with ROM32K (2026-11-19)
+- **Timestamp:** `2026-11-19T17:20:33+05:30`
+- **Details:** Integrated CPU, Memory, and ROM32K into full Hack Computer system.
+
