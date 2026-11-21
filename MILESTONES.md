@@ -57,3 +57,7 @@
 - **Timestamp:** `2026-11-19T17:20:33+05:30`
 - **Details:** Integrated CPU, Memory, and ROM32K into full Hack Computer system.
 
+### Milestone 14: Initialize assembler.py parser for Hack assembly language (2026-11-21)
+- **Timestamp:** `2026-11-21T11:05:50+05:30`
+- **Details:** Created command-line interface and instruction syntax tokenizer in Python.
+
