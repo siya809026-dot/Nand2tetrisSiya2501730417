@@ -61,3 +61,7 @@
 - **Timestamp:** `2026-11-21T11:05:50+05:30`
 - **Details:** Created command-line interface and instruction syntax tokenizer in Python.
 
+### Milestone 15: Implement two-pass symbol resolution and predefined symbols table (2026-11-22)
+- **Timestamp:** `2026-11-22T15:50:14+05:30`
+- **Details:** Added Pass 1 label collector and Pass 2 variable allocator starting at RAM[16].
+
