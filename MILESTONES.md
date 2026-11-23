@@ -65,3 +65,7 @@
 - **Timestamp:** `2026-11-22T15:50:14+05:30`
 - **Details:** Added Pass 1 label collector and Pass 2 variable allocator starting at RAM[16].
 
+### Milestone 16: Add parameter K=17 logic and K mod 3 = 2 duplicate label diagnostic warning (2026-11-23)
+- **Timestamp:** `2026-11-23T18:40:05+05:30`
+- **Details:** Enforced university requirement: warn on duplicate labels and preserve first definition.
+
