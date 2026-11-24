@@ -69,3 +69,7 @@
 - **Timestamp:** `2026-11-23T18:40:05+05:30`
 - **Details:** Enforced university requirement: warn on duplicate labels and preserve first definition.
 
+### Milestone 17: Write Box.asm keyboard polling loop for Row 17 to Row 36 (2026-11-24)
+- **Timestamp:** `2026-11-24T14:15:38+05:30`
+- **Details:** Configured 32px width (2 words) x 20 rows height mapped to RAM[16928..17537].
+
