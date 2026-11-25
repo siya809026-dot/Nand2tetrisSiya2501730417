@@ -73,3 +73,7 @@
 - **Timestamp:** `2026-11-24T14:15:38+05:30`
 - **Details:** Configured 32px width (2 words) x 20 rows height mapped to RAM[16928..17537].
 
+### Milestone 18: Assemble Box.asm to Box.hack and verify machine instructions (2026-11-25)
+- **Timestamp:** `2026-11-25T16:45:22+05:30`
+- **Details:** Verified 50 compiled 16-bit binary words with clean execution loop.
+
