@@ -77,3 +77,7 @@
 - **Timestamp:** `2026-11-25T16:45:22+05:30`
 - **Details:** Verified 50 compiled 16-bit binary words with clean execution loop.
 
+### Milestone 19: Create BoxTest.tst and BoxTest.cmp hardware simulation comparison files (2026-11-26)
+- **Timestamp:** `2026-11-26T13:35:10+05:30`
+- **Details:** Formulated automated hardware test script verifying RAM[16928, 16929, 17536, 17537].
+
