@@ -81,3 +81,7 @@
 - **Timestamp:** `2026-11-26T13:35:10+05:30`
 - **Details:** Formulated automated hardware test script verifying RAM[16928, 16929, 17536, 17537].
 
+### Milestone 20: Build real-time 16-bit Von Neumann CPU & Screen emulator UI (2026-11-27)
+- **Timestamp:** `2026-11-27T17:10:44+05:30`
+- **Details:** Integrated interactive HTML5 canvas screen, keyboard polling, and register monitor.
+
