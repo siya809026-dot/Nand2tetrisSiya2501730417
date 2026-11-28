@@ -85,3 +85,7 @@
 - **Timestamp:** `2026-11-27T17:10:44+05:30`
 - **Details:** Integrated interactive HTML5 canvas screen, keyboard polling, and register monitor.
 
+### Milestone 21: Complete Capstone Project Report and Viva Voce defense documentation (2026-11-28)
+- **Timestamp:** `2026-11-28T12:20:15+05:30`
+- **Details:** Authored formal 4-page ZOSMA report, VIVA_PREPARATION.md, and README.md.
+
