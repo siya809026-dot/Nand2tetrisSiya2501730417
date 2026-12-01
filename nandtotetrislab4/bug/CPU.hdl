@@ -1,0 +1,46 @@
+// CPU.hdl (BUGGY VERSION) - Lab 4, Task 3: the Lab 3 CPU with a deliberately faulty flag.
+// The ALU's real ng output is thrown away (ANDed with false), so the CPU
+// always thinks the result is "not negative".
+// This folder (bug/) is only for the faulty-CPU demo. Do not use it for other labs.
+CHIP CPU {
+    IN inM[16], instruction[16], reset;
+    OUT outM[16], writeM, addressM[15], pc[15];
+
+    PARTS:
+    // ---- A register ----
+    Not(in=instruction[15], out=isA);
+    Mux16(a=aluOut, b=instruction, sel=isA, out=aIn);
+    Or(a=isA, b=instruction[5], out=loadA);
+    ARegister(in=aIn, load=loadA, out=aOut, out[0..14]=addressM);
+
+    // ---- D register ----
+    And(a=instruction[15], b=instruction[4], out=loadD);
+    DRegister(in=aluOut, load=loadD, out=dOut);
+
+    // ---- ALU ----
+    Mux16(a=aOut, b=inM, sel=instruction[12], out=aluY);
+    ALU(x=dOut, y=aluY,
+        zx=instruction[11], nx=instruction[10],
+        zy=instruction[9],  ny=instruction[8],
+        f=instruction[7],   no=instruction[6],
+        out=aluOut, out=outM, zr=zr, ng=ngReal);
+
+    // ---- THE BUG: ng is forced to 0 ----
+    And(a=ngReal, b=false, out=ng);
+
+    // ---- write to memory ----
+    And(a=instruction[15], b=instruction[3], out=writeM);
+
+    // ---- jump logic (unchanged) ----
+    Or(a=zr, b=ng, out=zeroOrNeg);
+    Not(in=zeroOrNeg, out=pos);
+    And(a=instruction[2], b=ng,  out=jlt);
+    And(a=instruction[1], b=zr,  out=jeq);
+    And(a=instruction[0], b=pos, out=jgt);
+    Or(a=jlt, b=jeq, out=j12);
+    Or(a=j12, b=jgt, out=jumpIfC);
+    And(a=instruction[15], b=jumpIfC, out=jump);
+
+    // ---- program counter ----
+    PC(in=aOut, load=jump, inc=true, reset=reset, out[0..14]=pc);
+}

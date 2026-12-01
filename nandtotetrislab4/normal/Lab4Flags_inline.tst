@@ -1,0 +1,23 @@
+// Lab4Flags_inline.tst - Lab 4 Task 3: flags.hack (R0 = -7). RAM16K[1] is R1
+// Program is written straight into ROM32K (no .hack file needed).
+load Computer.hdl,
+output-list time%S1.4.1 reset%B2.1.2 ARegister[0]%D1.7.1 DRegister[0]%D1.7.1 PC[]%D0.4.0 RAM16K[0]%D1.7.1 RAM16K[1]%D1.7.1;
+
+set ROM32K[0] %B0000000000000111,
+set ROM32K[1] %B1110110011010000,
+set ROM32K[2] %B0000000000000000,
+set ROM32K[3] %B1110001100001000,
+set ROM32K[4] %B0000000000000000,
+set ROM32K[5] %B1111110000010000,
+set ROM32K[6] %B0000000000001001,
+set ROM32K[7] %B1110001100000011,
+set ROM32K[8] %B1110001111010000,
+set ROM32K[9] %B0000000000000001,
+set ROM32K[10] %B1110001100001000,
+set ROM32K[11] %B0000000000001011,
+set ROM32K[12] %B1110101010000111,
+output;
+
+repeat 16 {
+  tick, tock, output;
+}
