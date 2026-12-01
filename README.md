@@ -1,53 +1,16 @@
-# HACK COMPUTER LAB: MAKE THE COMPUTER DRAW A BOX
-## ETCMTC301 Capstone Engineering Project
-**Student Name:** Siya Singh  
-**Roll Number:** 2501730417 (Roll Ending: 417)  
-**Institution:** School of Engineering and Technology, K.R. Mangalam University  
-**Evaluation Scope:** 10.0 / 10.0 Marks Scope  
+# Lab 4 – Waveform Analysis and Instruction Cycle
 
----
+| File / folder | Purpose |
+|---|---|
+| Lab4_Report.docx | Report |
+| trace.asm / trace.hack | Tasks 1 and 2: R0 = 2 + 3, six clock cycles |
+| flags.asm / flags.hack | Task 3: R1 = abs(R0) with D;JGE (uses zr and ng) |
+| io.asm / io.hack | Task 4: keyboard (RAM[24576]) to screen (RAM[16384]) |
+| normal/ | Correct CPU, Memory, Computer and the two test scripts (program written into ROM32K) |
+| bug/CPU.hdl | Task 3: CPU with the ALU ng flag forced to 0 (used for the supplied CPU test, Fig. 5b) |
+| bug_single/Computer.hdl | Task 3: Computer with the CPU logic inside and the same ng bug (Fig. 5) |
+| assembler.py | Hack assembler (python assembler.py file.asm) |
+| hackmodel.py, figs.py | Python model of the Hack CPU and the script that drew the model waveforms (Fig. 2, 4, 6, 9) |
 
-### 🌐 Live Deployment
-- **GitHub Repository:** [https://github.com/siya809026-dot/Nand2tetrisSiya2501730417](https://github.com/siya809026-dot/Nand2tetrisSiya2501730417)
-- **Live GitHub Pages URL:** [https://siya809026-dot.github.io/Nand2tetrisSiya2501730417/](https://siya809026-dot.github.io/Nand2tetrisSiya2501730417/)
-- **One-Click Deploy on Vercel:** [Deploy on Vercel](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fsiya809026-dot%2FNand2tetrisSiya2501730417)
-- **One-Click Deploy on Render:** [Deploy on Render](https://render.com/deploy?repo=https://github.com/siya809026-dot/Nand2tetrisSiya2501730417)
-
----
-
-### 📐 Project Architecture & Hardware Specifications
-- **Parameter K:** 17 (derived from last digits of Roll Number `2501730417`)
-- **Variant Rule ($K \pmod 3$):** `17 mod 3 = 2` &rarr; **Case 2: Duplicate Label Detection Warning**
-- **Box Vertical Placement:** Starting Row 17, Height 20 rows (Row 17 to Row 36 inclusive)
-- **Box Horizontal Placement:** Columns 0 to 31 (32 pixels wide = 2 16-bit words)
-- **Screen Memory Mapping:**
-  - Row 17 Word 0: `RAM[16384 + 17 * 32] = RAM[16928]`
-  - Row 17 Word 1: `RAM[16929]`
-  - Row 36 Word 0: `RAM[17536]`
-  - Row 36 Word 1: `RAM[17537]`
-
----
-
-### 📦 Deliverable Modules
-1. **Part A: Hack Computer HDL (2.5 Marks)**
-   - `CPU.hdl`, `Memory.hdl`, `Computer.hdl`, `ALU.hdl`
-2. **Part B: Python Assembler & Symbol Table (3.0 Marks)**
-   - `assembler.py` with pure two-pass resolution and K mod 3 = 2 diagnostic warnings
-3. **Part C: Box Drawing Program & Emulator (2.5 Marks)**
-   - `Box.asm`, `Box.hack`, `BoxTest.tst`, `BoxTest.cmp`
-4. **Viva Voce Defense & Project Documentation (2.0 Marks)**
-   - `PROJECT_REPORT.md`, `VIVA_PREPARATION.md`, `README.md`
-
----
-
-### 🚀 Running Locally
-```bash
-# Option 1: Start local node server
-npm start
-
-# Visit in browser
-http://localhost:3000/
-
-# Option 2: Direct file
-# Double click index.html in any browser (Chrome, Brave, Edge)
-```
+Screenshots in the report (Fig. 1, 3, 5, 5b, 7, 8) are from the Hardware Simulator and the CPU Emulator.
+Fig. 2, 4, 6 and 9 are drawn from the Python model and the captions say so.

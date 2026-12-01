@@ -1,0 +1,56 @@
+// Computer.hdl (BUGGY VERSION) - Lab 4, Task 3
+// Same computer as the normal one, but the CPU logic is written directly inside
+// this file, and the ALU's ng flag is forced to 0 (And(a=ngReal, b=false, out=ng)).
+// Load ONLY this file (in the Computer slot). Afterwards reload normal/Computer.hdl.
+CHIP Computer {
+    IN reset;
+
+    PARTS:
+    ROM32K(address=pc, out=instruction);
+
+    // The IDE does not allow instruction[n] on an internal pin, so the bits are
+    // split out here (Or16 with b=false just copies the bus).
+    Or16(a=instruction, b=false,
+         out[0]=i0, out[1]=i1, out[2]=i2, out[3]=i3, out[4]=i4, out[5]=i5, out[6]=i6,
+         out[7]=i7, out[8]=i8, out[9]=i9, out[10]=i10, out[11]=i11, out[12]=i12, out[15]=i15);
+
+    // ---- A register ----
+    Not(in=i15, out=isA);
+    Mux16(a=aluOut, b=instruction, sel=isA, out=aIn);
+    Or(a=isA, b=i5, out=loadA);
+    ARegister(in=aIn, load=loadA, out=aOut, out[0..14]=addressM);
+
+    // ---- D register ----
+    And(a=i15, b=i4, out=loadD);
+    DRegister(in=aluOut, load=loadD, out=dOut);
+
+    // ---- ALU ----
+    Mux16(a=aOut, b=memOut, sel=i12, out=aluY);
+    ALU(x=dOut, y=aluY,
+        zx=i11, nx=i10,
+        zy=i9,  ny=i8,
+        f=i7,   no=i6,
+        out=aluOut, out=outM, zr=zr, ng=ngReal);
+
+    // ---- THE BUG: ng is forced to 0 ----
+    And(a=ngReal, b=false, out=ng);
+
+    // ---- write to memory ----
+    And(a=i15, b=i3, out=writeM);
+
+    // ---- jump logic (unchanged) ----
+    Or(a=zr, b=ng, out=zeroOrNeg);
+    Not(in=zeroOrNeg, out=pos);
+    And(a=i2, b=ng,  out=jlt);
+    And(a=i1, b=zr,  out=jeq);
+    And(a=i0, b=pos, out=jgt);
+    Or(a=jlt, b=jeq, out=j12);
+    Or(a=j12, b=jgt, out=jumpIfC);
+    And(a=i15, b=jumpIfC, out=jump);
+
+    // ---- program counter ----
+    PC(in=aOut, load=jump, inc=true, reset=reset, out[0..14]=pc);
+
+    // ---- data memory (RAM + screen + keyboard) ----
+    Memory(in=outM, load=writeM, address=addressM, out=memOut);
+}
